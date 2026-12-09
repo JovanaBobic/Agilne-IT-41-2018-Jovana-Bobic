@@ -1,0 +1,5 @@
+package CryptoConversion;
+
+public interface CryptoExchangeProxy {
+
+}

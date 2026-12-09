@@ -1,0 +1,5 @@
+package CryptoExchange;
+
+public interface CryptoExchangeRepository {
+
+}

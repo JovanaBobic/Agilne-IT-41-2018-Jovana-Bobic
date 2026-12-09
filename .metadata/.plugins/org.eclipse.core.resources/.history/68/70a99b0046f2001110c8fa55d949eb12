@@ -1,0 +1,5 @@
+package UsersService;
+
+public interface CyptoWalletProxy {
+
+}

@@ -1,0 +1,5 @@
+package CurrencyConversion;
+
+public interface UserServiceProxy {
+
+}

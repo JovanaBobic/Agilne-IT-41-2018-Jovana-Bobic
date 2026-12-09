@@ -1,0 +1,5 @@
+package CryptoWallet.model;
+
+public class CryptoWallet {
+
+}

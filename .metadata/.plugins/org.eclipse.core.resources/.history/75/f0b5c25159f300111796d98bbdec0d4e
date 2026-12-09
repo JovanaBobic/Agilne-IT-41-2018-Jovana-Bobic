@@ -1,0 +1,5 @@
+package CryptoExchange.model;
+
+public class CryptoExchange {
+
+}
